@@ -1,0 +1,28 @@
+# Core ML
+torch>=2.1.0
+transformer_lens>=1.14.0
+sae_lens>=3.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+
+# Tensor utilities
+einops>=0.7.0
+jaxtyping>=0.2.25
+fancy_einsum>=0.0.3
+
+# Visualization
+plotly>=5.18.0
+kaleido>=0.2.1
+
+# Experiment tracking
+wandb>=0.16.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Utilities
+tqdm>=4.66.0
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
